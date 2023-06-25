@@ -3,7 +3,7 @@
 
 ## Load Testing
 
-**I was tasked with performance testing the Bangla Puzzle website as part of my internship. I used JMeter to simulate 100-200 users accessing the website at the same time. The results showed that the website was able to handle the load without any significant performance degradation. The average response time was 2.3 seconds, and the maximum response time was 4.4 seconds. These results are well within the acceptable range and indicate that the website is capable of handling a decent number of concurrent users.**
+**I was tasked with performance testing the Bangla Puzzle website as part of my internship. I used JMeter to simulate 100-200 users accessing the website at the same time. The results showed that the website was able to handle the load without any significant performance degradation. The average response time was 2.3 seconds, and for 500 people the maximum response time was 5.5 seconds. These results are well within the acceptable range and indicate that the website is capable of handling a decent number of concurrent users.**
 
 ### Graphical User Interface
 
